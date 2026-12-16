@@ -1,0 +1,7 @@
+f06970bb1b16c2fb942eb9fbf3b889468e8ce1ff45653cf00aeb6c10b40a2288  ai-agents/copilot-studio-yaml-referencia-v1.0.11.zip
+4e47561bf08cffc17c22f5773d06e5deb98ad0b868cc6030894be1b094271da9  alm-and-versioning/copilot-studio-workflow-referencia-v1.0.0.zip
+e75b4670b5e687d8406fe9d2a9fe518c46e28083b6ab9ef105f42ce092753a88  alm-and-versioning/power-platform-solution-compare-v1.0.0.zip
+15db767d13fe0bdd667807a06e56e288b197a9d75d34047b75513642e9e03780  applications/canvas-apps-referencia-v2.1.1.zip
+24677ad7a503be903ef8a24da9b7106009b164b014c699d976407783a69fc782  automation/power-automate-ms-referencia-v2.1.0.zip
+ac6a74156a99fafabd1f08d5b18b0e3d558725efe10022fb32d2006d605081fd  data-and-integration/dataverse-referencia-v1.20.0.zip
+ab90dea7095c7af8238335177f4cbd0267ec15d5f79512c3670d1b260ecdb6be  testing-and-quality/eval-guide-referencia-v1.1.0.zip

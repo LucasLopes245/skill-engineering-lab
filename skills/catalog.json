@@ -1,0 +1,199 @@
+{
+  "categories": {
+    "automation": {
+      "title": "Automação (Power Automate)",
+      "intro": "Criar, depurar e manter fluxos."
+    },
+    "ai-agents": {
+      "title": "Agentes de IA (Copilot Studio)",
+      "intro": "Autoria de agentes."
+    },
+    "applications": {
+      "title": "Aplicativos (Power Apps)",
+      "intro": "Apps Canvas."
+    },
+    "data-and-integration": {
+      "title": "Dados e integração (Dataverse)",
+      "intro": "Modelagem, consultas e administração de dados."
+    },
+    "testing-and-quality": {
+      "title": "Testes e qualidade",
+      "intro": "Avaliação de agentes."
+    },
+    "alm-and-versioning": {
+      "title": "ALM e versionamento",
+      "intro": "Comparar soluções, sincronizar e publicar com segurança."
+    }
+  },
+  "skills": [
+    {
+      "name": "power-automate-ms-referencia",
+      "path": "skills/technology/power-automate-ms-referencia",
+      "title": "Power Automate (Microsoft)",
+      "category": "automation",
+      "version": "2.1.0",
+      "type": "adaptation",
+      "summary": "Construção e diagnóstico de fluxos, definições, conexões e erros.",
+      "when": "Ao criar ou depurar um fluxo e precisar de orientação técnica.",
+      "author": "Microsoft",
+      "license": "MIT",
+      "source": "https://github.com/microsoft/power-platform-skills/tree/740b196a456127dbba7e535bdd70cac5e0b66cb2/plugins/power-automate",
+      "dependencies": "Nenhuma. Não acessa ambientes.",
+      "validation": "Instalada no ChatGPT; uso não testado.",
+      "distribute": true,
+      "example": "Meu fluxo falha com InvalidTemplate. Que informações você precisa e como corrigir?",
+      "compat": {
+        "ChatGPT": "instalada",
+        "Claude": "formato",
+        "Claude Code": "formato",
+        "Codex": "formato",
+        "Copilot Studio": "formato"
+      }
+    },
+    {
+      "name": "copilot-studio-yaml-referencia",
+      "path": "skills/technology/copilot-studio-yaml-referencia",
+      "title": "Copilot Studio YAML (CAT)",
+      "category": "ai-agents",
+      "version": "1.0.11",
+      "type": "adaptation",
+      "summary": "Autoria em YAML de tópicos, ações e conhecimento, com padrões e esquemas.",
+      "when": "Para agentes Copilot Studio Classic/Standard editados em YAML. Confirme o tipo do agente antes.",
+      "author": "Microsoft Copilot Studio CAT Team",
+      "license": "MIT",
+      "source": "https://github.com/microsoft/skills-for-copilot-studio/tree/9c42d3a612c6e06389b6e5b4eed579aaed1a8b63",
+      "dependencies": "Nenhuma. Validação, push e testes exigem o plugin original.",
+      "validation": "Instalada no ChatGPT; uso não testado.",
+      "distribute": true,
+      "example": "Escreva o YAML de um tópico que coleta o número de um chamado.",
+      "compat": {
+        "ChatGPT": "instalada",
+        "Claude": "formato",
+        "Claude Code": "formato",
+        "Codex": "formato",
+        "Copilot Studio": "formato"
+      }
+    },
+    {
+      "name": "canvas-apps-referencia",
+      "path": "skills/technology/canvas-apps-referencia",
+      "title": "Canvas Apps (Microsoft)",
+      "category": "applications",
+      "version": "2.1.1",
+      "type": "adaptation",
+      "summary": "Guia de design e técnico, planejamento e verificações de qualidade.",
+      "when": "Ao planejar ou revisar um app Canvas (.pa.yaml).",
+      "author": "Microsoft",
+      "license": "MIT",
+      "source": "https://github.com/microsoft/power-platform-skills/tree/740b196a456127dbba7e535bdd70cac5e0b66cb2/plugins/canvas-apps",
+      "dependencies": "Nenhuma. Não compila nem abre apps.",
+      "validation": "Instalada no ChatGPT; uso não testado.",
+      "distribute": true,
+      "example": "Revise o layout desta tela e liste problemas de acessibilidade.",
+      "compat": {
+        "ChatGPT": "instalada",
+        "Claude": "formato",
+        "Claude Code": "formato",
+        "Codex": "formato",
+        "Copilot Studio": "formato"
+      }
+    },
+    {
+      "name": "dataverse-referencia",
+      "path": "skills/technology/dataverse-referencia",
+      "title": "Dataverse",
+      "category": "data-and-integration",
+      "version": "1.20.0",
+      "type": "adaptation",
+      "summary": "Consultas, dados, metadados, soluções, segurança e administração.",
+      "when": "Dúvidas de modelagem, consultas OData/Web API e ciclo de vida de soluções.",
+      "author": "Microsoft",
+      "license": "MIT",
+      "source": "https://github.com/microsoft/Dataverse-skills/tree/d4c596ab8607fe4d2093365ff5e260562fa70a62",
+      "dependencies": "Nenhuma. Sem MCP, CLI ou acesso a ambientes.",
+      "validation": "Carregada e usada em um teste sintético no ChatGPT (15/12/2026).",
+      "distribute": true,
+      "example": "Como filtrar contas ativas pela Web API do Dataverse?",
+      "compat": {
+        "ChatGPT": "testada",
+        "Claude": "formato",
+        "Claude Code": "formato",
+        "Codex": "formato",
+        "Copilot Studio": "formato"
+      }
+    },
+    {
+      "name": "eval-guide-referencia",
+      "path": "skills/technology/eval-guide-referencia",
+      "title": "Eval Guide",
+      "category": "testing-and-quality",
+      "version": "1.1.0",
+      "type": "adaptation",
+      "summary": "Planejar avaliações de agentes, gerar casos e triar falhas.",
+      "when": "Antes e depois de testar um agente Copilot Studio.",
+      "author": "Microsoft",
+      "license": "MIT",
+      "source": "https://github.com/microsoft/eval-guide/tree/353970943c5f310a74b8b809ee2fa89a826451d5",
+      "dependencies": "Nenhuma. Não executa testes.",
+      "validation": "Instalada no ChatGPT; uso não testado.",
+      "distribute": true,
+      "example": "Monte 10 casos de teste para um agente que responde dúvidas de RH.",
+      "compat": {
+        "ChatGPT": "instalada",
+        "Claude": "formato",
+        "Claude Code": "formato",
+        "Codex": "formato",
+        "Copilot Studio": "formato"
+      }
+    },
+    {
+      "name": "copilot-studio-workflow-referencia",
+      "path": "skills/technology/copilot-studio-workflow-referencia",
+      "title": "Copilot Studio Workflow (FastTrack)",
+      "category": "alm-and-versioning",
+      "version": "1.0.0",
+      "type": "adaptation",
+      "summary": "Ciclo pull, revert, push e publish, empacotamento de soluções e armadilhas.",
+      "when": "Ao organizar o versionamento e a publicação de um agente.",
+      "author": "Microsoft FastTrack",
+      "license": "MIT",
+      "source": "https://github.com/microsoft/FastTrack/tree/542095c64d0ec6fb56b989554918a46c3e850a2c/copilot-agent-samples/github-copilot-skills/copilot-studio-workflow",
+      "dependencies": "Nenhuma. Scripts e pac não incluídos.",
+      "validation": "Instalada no ChatGPT; uso não testado.",
+      "distribute": true,
+      "example": "Que passos sigo para trazer alterações da nuvem sem levar URLs de ambiente para o Git?",
+      "compat": {
+        "ChatGPT": "instalada",
+        "Claude": "formato",
+        "Claude Code": "formato",
+        "Codex": "formato",
+        "Copilot Studio": "formato"
+      }
+    },
+    {
+      "name": "power-platform-solution-compare",
+      "path": "skills/technology/power-platform-solution-compare",
+      "title": "Power Platform Solution Compare",
+      "category": "alm-and-versioning",
+      "version": "1.0.0",
+      "type": "external",
+      "summary": "Compara dois exports de solução e gera relatório de mudanças e riscos.",
+      "when": "Antes de importar ou promover uma solução entre ambientes.",
+      "author": "Arindam Choudhury (comunidade, galeria CAT Agent Skills)",
+      "license": "MIT",
+      "source": "https://github.com/microsoft/cat-agent-skills/tree/07b5cd188f605841d3cf64bf9fa1e17ed1a0e584/submissions/power-platform-solution-compare",
+      "dependencies": "Python 3 (só biblioteca padrão) e execução de código na IA.",
+      "validation": "Script testado localmente com pacotes sintéticos; instalada no ChatGPT, uso não testado.",
+      "distribute": true,
+      "claudeWebNote": "Descrição acima de 200 caracteres: o claude.ai pode recusar o upload.",
+      "example": "Compare estes dois exports da solução e diga o que pode quebrar na importação.",
+      "compat": {
+        "ChatGPT": "instalada",
+        "Claude": "risco",
+        "Claude Code": "formato",
+        "Codex": "formato",
+        "Copilot Studio": "formato"
+      }
+    }
+  ]
+}

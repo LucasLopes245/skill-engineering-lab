@@ -1,0 +1,1 @@
+Fonte: microsoft/cat-agent-skills, submissions/power-platform-solution-compare, v1.0.0, commit 07b5cd1. Autor da submissão: Arindam Choudhury (comunidade; não é produto oficial Microsoft). MIT. Arquivos sem alteração. O script `solution_diff.py` usa só biblioteca padrão e não acessa rede; sua execução depende de o ChatGPT ter execução de código habilitada (não verificado).

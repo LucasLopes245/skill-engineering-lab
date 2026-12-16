@@ -1,0 +1,65 @@
+name: Pacotes de skills
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths: ['skills/**', 'tools/**', 'packages/**', 'README.md', 'CATALOG.md', '.github/workflows/packages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pacotes-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/skill_lab.mjs validate
+      - run: node --test tools/build_packages.test.mjs
+      - run: node tools/build_packages.mjs --lint
+
+  publicar:
+    needs: validar
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gerar pacotes e catálogo
+        run: node tools/build_packages.mjs
+      - name: Gravar pacotes atualizados
+        # Commits feitos com GITHUB_TOKEN não disparam novos workflows; [skip ci] reforça.
+        run: |
+          git add packages README.md CATALOG.md
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Atualiza pacotes e catálogo [skip ci]"
+            git push
+          fi
+      - name: Criar Releases das versões novas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for zip in packages/*/*.zip; do
+            tag="$(basename "$zip" .zip)"
+            if ! gh release view "$tag" >/dev/null 2>&1; then
+              (cd "$(dirname "$zip")" && sha256sum "$(basename "$zip")") > "/tmp/$tag.zip.sha256"
+              gh release create "$tag" "$zip" "/tmp/$tag.zip.sha256" --target "$(git rev-parse HEAD)" \
+                --title "$tag" --notes "Pacote gerado automaticamente. Consulte o README para instalação, licença e limitações."
+            fi
+          done

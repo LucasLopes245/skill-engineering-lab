@@ -1,0 +1,4 @@
+# Bytes preservados: os pacotes devem ser idênticos em qualquer sistema.
+skills/** -text
+packages/** -text
+*.zip binary

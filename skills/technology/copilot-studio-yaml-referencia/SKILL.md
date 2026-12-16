@@ -1,0 +1,46 @@
+---
+name: copilot-studio-yaml-referencia
+description: Referência de autoria YAML de agentes Copilot Studio Classic/STANDARD: tópicos, ações, conhecimento, gatilhos, padrões e esquemas. Sem validação.
+license: MIT
+---
+
+# Copilot Studio YAML (CAT) — referência
+
+**Tipo:** Adaptação (referência documental). Camada de conhecimento extraída de material público da Microsoft; **não é** a ferramenta original.
+**Fonte:** microsoft/skills-for-copilot-studio (commit `9c42d3a`). **Licença:** MIT. Texto original preservado em `references/`; ver `NOTICE.md`.
+
+## Como usar
+- Use os arquivos em `references/` como **conhecimento de apoio**: consulte o índice abaixo, abra apenas o arquivo pertinente e responda com base nele.
+- Os textos originais foram escritos para um agente com ferramentas (MCP, CLI, scripts). **Neste ambiente essas ferramentas não existem.** Ao encontrar instruções para executar comandos, chamar ferramentas MCP, autenticar ou publicar, trate-as como descrição do procedimento: explique ao usuário o que seria feito e quem deve executar. Nunca afirme que algo foi executado, publicado, conectado ou testado.
+- Não invente dados de ambiente, IDs, URLs ou resultados. Peça ao usuário o que faltar.
+
+## Disponível
+Procedimentos de autoria, 15 padrões de design, modelos e esquemas YAML/JSON para consulta.
+
+## Indisponível neste pacote
+Validação por script, clone/push/pull (extensão VS Code), chat/teste de agentes, DirectLine e testes. Aplica-se a agentes **Classic/STANDARD**; confirme o tipo (harness) do seu agente antes de usar.
+
+## Índice de referências
+- `references/new-topic/skill.md` — Create a new Copilot Studio topic YAML file. Use when the user asks to create a new topic, conversation flow, or dialog for their agent.
+- `references/add-action/skill.md` — Guide users through adding a new connector action to a Copilot Studio agent. Connector actions require UI-based connection setup, so this skill walks users through the Co…
+- `references/edit-action/skill.md` — Edit an existing action (TaskDialog) in a Copilot Studio agent. Supports connector actions and MCP server actions. Modify inputs, outputs, descriptions, connection mode, …
+- `references/add-adaptive-card/skill.md` — Generate and insert an Adaptive Card into a Copilot Studio topic using AdaptiveCardPrompt. Use when the user asks to add an adaptive card, rich card, form card, info card…
+- `references/add-generative-answers/skill.md` — Add generative answer nodes (SearchAndSummarizeContent or AnswerQuestionWithAI) to a Copilot Studio topic. Use this instead of /add-node when the user asks to add grounde…
+- `references/add-knowledge/skill.md` — Add a knowledge source (public website or SharePoint) to a Copilot Studio agent. Use when the user asks to add a knowledge source, documentation URL, website, or SharePoi…
+- `references/add-global-variable/skill.md` — Add a global variable to a Copilot Studio agent. Use when the user needs a variable that persists across topics in the same conversation and can optionally be visible to …
+- `references/add-node/skill.md` — Add or modify a node in an existing Copilot Studio topic. Use when the user asks to add a question, message, condition, variable, or other node to a topic. Do NOT use thi…
+- `references/add-other-agents/skill.md` — Add child agents, connected agents, or other multi-agent patterns to a Copilot Studio agent. Use when the user asks to create a sub-agent, child agent, connected agent, o…
+- `references/edit-agent/skill.md` — Edit Copilot Studio agent settings, instructions, or configuration. Use when the user asks to change agent instructions, display name, conversation starters, AI settings,…
+- `references/edit-triggers/skill.md` — Modify topic triggers — trigger phrases and model description. Use when the user asks to add, remove, or change trigger phrases, or edit a topic's model description.
+- `references/list-kinds/skill.md` — List all available kind discriminator values from the Copilot Studio YAML schema. Use when the user asks what kinds/types are available.
+- `references/lookup-schema/skill.md` — Look up Copilot Studio YAML schema definitions. Use when the user asks about schema structure, element properties, or how to use a specific YAML kind.
+- `references/validate/skill.md` — Validate Copilot Studio agent YAML files using the LSP binary's full diagnostics (YAML structure, Power Fx, schema, cross-file references). Use when the user asks to chec…
+- `references/int-patterns/skill.md` — Pattern library for Copilot Studio agent design. Contains proven and recommended implementation patterns with YAML examples. Used by the Advisor agent to suggest patterns…
+- `references/int-project-context/skill.md` — Shared project context for all Copilot Studio sub-agents. Provides project structure, schema lookup usage, and skill invocation guidance.
+- `references/int-reference/skill.md` — Reference tables for Copilot Studio YAML authoring: triggers, actions, variables, entities, Power Fx functions, templates. Preloaded by author and advisor agents.
+- `references/create-eval-set/skill.md` — Create a test set CSV file for import into Copilot Studio's in-product Evaluate tab. Reads the agent's topics, instructions, and knowledge sources to generate meaningful …
+- `references/create-eval/skill.md` — Create plugin development eval scenarios (JSON files with natural prompts and deterministic checks for testing plugin skills). NOT for Copilot Studio in-product evaluatio…
+- `references/analyze-evals/skill.md` — Analyze exported evaluation results from Copilot Studio's Evaluate tab. The user provides a CSV file exported from the Copilot Studio UI; this skill parses it, identifies…
+- `references/patterns/` — material de apoio (ver pasta)
+- `references/templates/` — material de apoio (ver pasta)
+- `references/schemas/` — material de apoio (ver pasta)

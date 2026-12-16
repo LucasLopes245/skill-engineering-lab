@@ -1,5 +1,12 @@
 # Histórico
 
+## 2026-12-16 — Biblioteca de competências
+
+- Importadas sete competências de terceiros (MIT) em `skills/technology/`: seis adaptações documentais e a Solution Compare.
+- Criados `skills/catalog.json`, `packages/` por finalidade, `tools/build_packages.mjs` com testes e o workflow `packages.yml` (validação, pacotes, hashes e Releases).
+- README reescrito como página inicial; guias de instalação e empacotamento atualizados.
+- Verificação: testes do empacotador e validador locais; varredura de padrões de segredos. Nenhuma competência homologada.
+
 ## 2026-12-10 — Fundação local
 
 - Criada a estrutura documental, catálogo de candidatas, templates e validador estrutural em Node.js sem dependências externas.

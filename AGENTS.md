@@ -8,3 +8,4 @@ Este repositório pesquisa, desenvolve, avalia e distribui o menor conjunto de s
 - Leia apenas o documento necessário: arquitetura em `docs/architecture.md`, processo em `docs/development-standards.md`, avaliação em `docs/evaluation-standards.md`, distribuição em `docs/installation-guide.md` e decisões em `docs/governance.md`.
 - Diferencie proposta, teste executado e resultado comprovado. Registre fontes em `research/sources.md`, resultados em `evaluations/results/` e mudanças em `CHANGELOG.md`.
 - Valide antes de distribuir: `node tools/skill_lab.mjs validate`; revise conteúdo e riscos manualmente. Não versione segredos, dados pessoais ou conteúdo corporativo.
+- Para publicar, registre a skill em `skills/catalog.json` e rode `node tools/build_packages.mjs`. Não edite `packages/` à mão. Detalhes em `docs/packaging.md`.
