@@ -9,3 +9,17 @@ Este repositório pesquisa, desenvolve, avalia e distribui o menor conjunto de s
 - Diferencie proposta, teste executado e resultado comprovado. Registre fontes em `research/sources.md`, resultados em `evaluations/results/` e mudanças em `CHANGELOG.md`.
 - Valide antes de distribuir: `node tools/skill_lab.mjs validate`; revise conteúdo e riscos manualmente. Não versione segredos, dados pessoais ou conteúdo corporativo.
 - Para publicar, registre a skill em `skills/catalog.json` e rode `node tools/build_packages.mjs`. Não edite `packages/` à mão. Detalhes em `docs/packaging.md`.
+
+## Skill Lab: contexto e validação
+
+- `project-context` fica em `skills/universal/project-context`; a instalação local
+  em `.agents/skills/project-context` é uma cópia de avaliação, ignorada pelo Git.
+- Se o projeto em trabalho já tiver `.project-context`, use `resume` com a raiz e
+  a tarefa; leia apenas módulos relevantes. Inicialize quando solicitado ou necessário
+  à continuidade. Não inicialize automaticamente o contexto de todo o laboratório
+  para testar uma fixture.
+- Ao concluir mudanças relevantes em projeto com contexto, atualize módulos
+  afetados e valide. Se algo continuar desatualizado, declare a lacuna.
+- Ao alterar esta skill: `python evaluations/test-cases/test_project_context.py`
+  e `python tools/demo_project_context.py`, além dos validadores existentes.
+- Veja `docs/skill-lab.md` para instalação, arquitetura, modos e limites.

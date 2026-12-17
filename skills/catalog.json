@@ -23,6 +23,10 @@
     "alm-and-versioning": {
       "title": "ALM e versionamento",
       "intro": "Comparar soluções, sincronizar e publicar com segurança."
+    },
+    "project-context": {
+      "title": "Contexto e continuidade de projetos",
+      "intro": "Retomada seletiva e manutenção incremental."
     }
   },
   "skills": [
@@ -192,6 +196,30 @@
         "Claude": "risco",
         "Claude Code": "formato",
         "Codex": "formato",
+        "Copilot Studio": "formato"
+      }
+    },
+    {
+      "name": "project-context",
+      "path": "skills/universal/project-context",
+      "title": "Project Context",
+      "category": "project-context",
+      "version": "0.1.0",
+      "type": "own",
+      "summary": "Contexto persistente modular, retomada seletiva e detecção de mudanças.",
+      "when": "Ao iniciar ou retomar projetos e manter contexto entre sessões.",
+      "author": "Skill Engineering Lab",
+      "license": "Autoria própria; licença de redistribuição não definida",
+      "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/universal/project-context",
+      "dependencies": "Python 3.10+ e execução local; Git opcional. Escreve apenas contexto do projeto.",
+      "validation": "Em avaliação: testes locais e sessões simuladas com/sem Git; sem homologação ou teste independente de modelo.",
+      "distribute": true,
+      "example": "Use $project-context para retomar o projeto, verificar alterações e consultar apenas os módulos relevantes.",
+      "compat": {
+        "ChatGPT": "formato",
+        "Claude": "formato",
+        "Claude Code": "formato",
+        "Codex": "instalada",
         "Copilot Studio": "formato"
       }
     }

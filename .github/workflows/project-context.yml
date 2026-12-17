@@ -1,0 +1,31 @@
+name: Project Context
+
+on:
+  pull_request:
+    paths: ['skills/universal/project-context/**', 'tools/*project_context.py', 'evaluations/**', '.github/workflows/project-context.yml']
+  push:
+    branches: [main]
+    paths: ['skills/universal/project-context/**', 'tools/*project_context.py', 'evaluations/**', '.github/workflows/project-context.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  context:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: python evaluations/test-cases/test_project_context.py
+      - run: python tools/demo_project_context.py --report work/ci-metrics.json
+      - run: node tools/skill_lab.mjs validate
+      - run: node tools/build_packages.mjs --lint

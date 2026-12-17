@@ -1,0 +1,10 @@
+{
+  "name": "intake",
+  "trigger": "manual",
+  "steps": [
+    "validate",
+    "approve",
+    "create-order"
+  ],
+  "environment": "synthetic"
+}

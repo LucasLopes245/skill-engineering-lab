@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "max_file_bytes": 2000000,
+  "exclude": ["*.zip", "*.pdf", "*.png", "*.jpg", "*.db", "*.sqlite", "*.lock", "work/*"],
+  "modules": {
+    "arquitetura": {"level": 2, "keywords": ["arquitetura", "estrutura", "stack", "tecnologias"], "sources": ["README*", "docs/architecture*", "package.json", "pyproject.toml", "*.sln"], "depends_on": []},
+    "componentes": {"level": 2, "keywords": ["componentes", "funcionalidade", "implementação", "código"], "sources": ["src/*", "app/*", "tests/*", "flows/*", "apps/*", "agents/*"], "depends_on": []},
+    "regras": {"level": 2, "keywords": ["regras", "negócio", "validação", "aprovação"], "sources": ["docs/business*", "rules/*", "src/domain/*"], "depends_on": ["componentes"]},
+    "decisoes": {"level": 2, "keywords": ["decisões", "justificativa", "adr"], "sources": ["docs/adr/*", "docs/decisions*"], "depends_on": []},
+    "convencoes": {"level": 2, "keywords": ["convenções", "padrões", "testes"], "sources": ["AGENTS.md", "CONTRIBUTING*", ".editorconfig", "tests/*"], "depends_on": []},
+    "integracoes": {"level": 3, "keywords": ["integração", "api", "dependências", "conector", "dataverse"], "sources": ["integrations/*", "docs/api*", "package*.json", "requirements*.txt", "pyproject.toml", "connections/*"], "depends_on": []},
+    "estado": {"level": 2, "keywords": ["estado", "pendências", "próximos", "concluído", "status"], "sources": ["README*", "CHANGELOG*", "docs/status*", "docs/roadmap*"], "depends_on": ["componentes"]},
+    "problemas": {"level": 3, "keywords": ["problema", "erro", "restrições", "limitações", "bug"], "sources": ["docs/issues*", "docs/limitations*", "tests/*"], "depends_on": ["componentes"]}
+  }
+}

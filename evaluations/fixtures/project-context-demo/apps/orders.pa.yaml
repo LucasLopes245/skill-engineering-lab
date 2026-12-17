@@ -1,0 +1,4 @@
+Screen: Orders
+Controls:
+  - Name: CreateButton
+    Action: CreateOrder
