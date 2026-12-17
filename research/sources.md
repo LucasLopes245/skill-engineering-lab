@@ -13,3 +13,10 @@ Consultadas em 2026-12-10:
 | [GitHub CLI auth login](https://cli.github.com/manual/gh_auth_login) | Oficial | Login por navegador. |
 
 Fontes para leitura crítica posterior, sem alegar validação nesta etapa: [Skills and Agents SDK](https://developers.openai.com/blog/skills-agents-sdk), [Eval skills](https://developers.openai.com/blog/eval-skills), [artigo arXiv 2602.12670](https://arxiv.org/abs/2602.12670), [vídeo indicado](https://www.youtube.com/watch?v=n8crERXHHLw). Experiências comunitárias serão registradas somente com fonte, data e contexto. Recomendações de comunidade não substituem especificação ou testes locais.
+
+## Project Context — consulta em 17/12/2026
+
+- https://learn.chatgpt.com/docs/build-skills — formato, carregamento progressivo, descoberta em .agents/skills e seleção explícita.
+- https://learn.chatgpt.com/docs/agent-configuration/agents-md — instruções persistentes por projeto.
+- https://learn.chatgpt.com/docs/hooks — eventos, confiança, limites por superfície e timeout de SessionEnd.
+- Evidência local: codex-cli 0.178.0-alpha.5, Python 3.14.3, Git 2.53.0; testes e limitações em evaluations/results/project-context.md.

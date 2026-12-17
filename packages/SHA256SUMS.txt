@@ -4,4 +4,5 @@ e75b4670b5e687d8406fe9d2a9fe518c46e28083b6ab9ef105f42ce092753a88  alm-and-versio
 15db767d13fe0bdd667807a06e56e288b197a9d75d34047b75513642e9e03780  applications/canvas-apps-referencia-v2.1.1.zip
 24677ad7a503be903ef8a24da9b7106009b164b014c699d976407783a69fc782  automation/power-automate-ms-referencia-v2.1.0.zip
 ac6a74156a99fafabd1f08d5b18b0e3d558725efe10022fb32d2006d605081fd  data-and-integration/dataverse-referencia-v1.20.0.zip
+fa4de3f87a9336af791bd96c5c063e0beb8f487d6f1a087876d47c489e21c3ad  project-context/project-context-v0.1.0.zip
 ab90dea7095c7af8238335177f4cbd0267ec15d5f79512c3670d1b260ecdb6be  testing-and-quality/eval-guide-referencia-v1.1.0.zip

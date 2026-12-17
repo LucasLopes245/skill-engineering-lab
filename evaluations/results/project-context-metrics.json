@@ -1,0 +1,87 @@
+{
+  "method": "Processos novos simulam sessões; sem chamadas de modelo, medição de créditos ou tokenizer real. Baseline é leitura exaustiva dos arquivos elegíveis; não compara com busca seletiva nativa do agente.",
+  "git": {
+    "backend": "git+sha256",
+    "steps": [
+      "initialize-confirmed",
+      "session-1-process-ended",
+      "new-process-resume",
+      "query-limit-10",
+      "implement-and-test-cancel",
+      "incremental-update-two-modules",
+      "new-process-resume",
+      "detect-stale-limit-20"
+    ],
+    "full_analysis": {
+      "source_files_loaded": 27,
+      "bytes": 19796,
+      "estimated_tokens_chars_div_4": 4772
+    },
+    "selective_resume": {
+      "context_files_loaded": 3,
+      "includes": [
+        "SKILL.md",
+        "resume JSON (includes SUMMARY.md)",
+        "modules/pedidos.md"
+      ],
+      "source_files_loaded_by_model": 0,
+      "estimated_tokens_chars_div_4": 1545,
+      "helper_source_files_hashed": 0,
+      "helper_source_bytes_hashed": 0,
+      "helper_context_files_read": 9
+    },
+    "estimated_context_reduction_percent": 67.6,
+    "modules_rewritten_for_feature": [
+      "pedidos",
+      "estado"
+    ],
+    "stale_detected": [
+      "estado",
+      "pedidos"
+    ],
+    "feature_assertions_passed": 2,
+    "final_context_valid": true
+  },
+  "without_git": {
+    "backend": "filesystem+sha256",
+    "steps": [
+      "initialize-confirmed",
+      "session-1-process-ended",
+      "new-process-resume",
+      "query-limit-10",
+      "implement-and-test-cancel",
+      "incremental-update-two-modules",
+      "new-process-resume",
+      "detect-stale-limit-20"
+    ],
+    "full_analysis": {
+      "source_files_loaded": 27,
+      "bytes": 19796,
+      "estimated_tokens_chars_div_4": 4772
+    },
+    "selective_resume": {
+      "context_files_loaded": 3,
+      "includes": [
+        "SKILL.md",
+        "resume JSON (includes SUMMARY.md)",
+        "modules/pedidos.md"
+      ],
+      "source_files_loaded_by_model": 0,
+      "estimated_tokens_chars_div_4": 1537,
+      "helper_source_files_hashed": 0,
+      "helper_source_bytes_hashed": 0,
+      "helper_context_files_read": 9
+    },
+    "estimated_context_reduction_percent": 67.8,
+    "modules_rewritten_for_feature": [
+      "pedidos",
+      "estado"
+    ],
+    "stale_detected": [
+      "estado",
+      "pedidos"
+    ],
+    "feature_assertions_passed": 2,
+    "final_context_valid": true
+  }
+}

@@ -19,6 +19,7 @@ Gerado a partir de `skills/catalog.json`. Publicação **não** significa homolo
 | Eval Guide | 🟢 | ⚪ | ⚪ | ⚪ | ⚪ |
 | Copilot Studio Workflow (FastTrack) | 🟢 | ⚪ | ⚪ | ⚪ | ⚪ |
 | Power Platform Solution Compare | 🟢 | ⚠️ | ⚪ | ⚪ | ⚪ |
+| Project Context | ⚪ | ⚪ | ⚪ | 🟢 | ⚪ |
 
 ### Automação (Power Automate)
 
@@ -142,20 +143,49 @@ Gerado a partir de `skills/catalog.json`. Publicação **não** significa homolo
 
 </details>
 
+### Contexto e continuidade de projetos
+
+| Competência | Para que serve | Quando usar | Versão | Baixar |
+| --- | --- | --- | --- | --- |
+| [Project Context](skills/universal/project-context/SKILL.md) | Contexto persistente modular, retomada seletiva e detecção de mudanças. | Ao iniciar ou retomar projetos e manter contexto entre sessões. | 0.1.0 | **[⬇ ZIP](https://github.com/LucasLopes245/skill-engineering-lab/raw/main/packages/project-context/project-context-v0.1.0.zip)** |
+
+<details>
+<summary>Detalhes: Project Context</summary>
+
+- **Tipo:** Própria da equipe
+- **Autoria e licença:** Skill Engineering Lab, Autoria própria; licença de redistribuição não definida ([fonte oficial](https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/universal/project-context))
+- **Dependências:** Python 3.10+ e execução local; Git opcional. Escreve apenas contexto do projeto.
+- **Validação:** Em avaliação: testes locais e sessões simuladas com/sem Git; sem homologação ou teste independente de modelo.
+- **Exemplo de pedido:** “Use $project-context para retomar o projeto, verificar alterações e consultar apenas os módulos relevantes.”
+- **Arquivos-fonte:** [skills/universal/project-context](skills/universal/project-context)
+
+</details>
+
 <!-- catalogo:fim -->
 
 ## Candidatas em estudo
 
+### Project Context — em avaliação (0.1.0)
+
+Pedido explícito de 17/12/2026: manter contexto persistente entre sessões, com
+retomada seletiva e atualização incremental. Recorrência: cada nova sessão e
+mudança relevante. Abrangência: software, dados, APIs e artefatos exportados de
+Power Platform e agentes. Consolida as candidatas `project-discovery` e
+`context-management` para este objetivo; `AGENTS.md` apenas aciona o procedimento,
+não armazena o contexto inteiro. Benefício esperado: reduzir arquivos e texto
+carregados pelo modelo, preservando validação nas fontes. Medição e limites em
+`evaluations/results/project-context.md`. Não homologada para produção.
+
 | Skill | Categoria | Estado | Necessidade e sobreposição |
 | --- | --- | --- | --- |
-| project-discovery | universal | candidata | Investigar contexto; verificar sobreposição com AGENTS.md e ferramentas de busca. |
+| project-discovery | universal | consolidada | Inicialização e descoberta cobertas por project-context; evitar skill duplicada. |
 | implementation-planning | universal | candidata | Planejar mudanças complexas; comparar com capacidade nativa do agente. |
 | root-cause-analysis | universal | candidata | Diagnóstico recorrente; medir ganho sobre investigação comum. |
 | code-review | universal | candidata | Revisão sistemática; avaliar duplicação com revisores existentes. |
 | testing-validation | universal | candidata | Escolha de testes proporcionais; avaliar ativação precisa. |
 | security-review | universal | candidata | Revisão especializada quando solicitada; risco de acionamento excessivo. |
 | technical-documentation | universal | candidata | Documentação recorrente; evitar regras genéricas. |
-| context-management | meta | candidata | Continuidade e economia de contexto; avaliar sobreposição com AGENTS.md. |
+| context-management | meta | consolidada | Continuidade implementada em project-context universal; AGENTS.md apenas aciona o método. |
 | performance-optimization | technological | candidata | Requer escopo por tecnologia antes de desenvolver. |
 | dependency-audit | technological | candidata | Requer ecossistema e ferramentas definidos. |
 | git-workflow | universal | candidata | Fluxo de versionamento; testar se instruções locais bastam. |

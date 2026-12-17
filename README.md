@@ -18,7 +18,7 @@ Uma **Agent Skill** é uma pasta com um arquivo `SKILL.md` (instruções) e, às
 | **CLI** | Programa de linha de comando (ex.: `pac`) | Sim |
 
 > [!IMPORTANT]
-> Os ZIPs daqui levam **conhecimento**, não acesso: nenhum deles entra em ambientes, publica ou executa fluxos. Nenhuma competência está **homologada**; confira as respostas antes de usar em produção. Várias são adaptações de material da Microsoft e **não são produtos oficiais**.
+> Os ZIPs não fornecem credenciais nem acesso a ambientes. Algumas skills incluem scripts locais: `project-context` grava contexto no projeto e Solution Compare compara arquivos; confira as dependências de cada uma. Nenhuma competência está **homologada**; confira as respostas antes de usar em produção. Várias são adaptações de material da Microsoft e **não são produtos oficiais**.
 
 ## 📚 Catálogo
 
@@ -39,6 +39,7 @@ Clique em **⬇ ZIP** para baixar. Conferência opcional: [`packages/SHA256SUMS.
 | Eval Guide | 🟢 | ⚪ | ⚪ | ⚪ | ⚪ |
 | Copilot Studio Workflow (FastTrack) | 🟢 | ⚪ | ⚪ | ⚪ | ⚪ |
 | Power Platform Solution Compare | 🟢 | ⚠️ | ⚪ | ⚪ | ⚪ |
+| Project Context | ⚪ | ⚪ | ⚪ | 🟢 | ⚪ |
 
 ### Automação (Power Automate)
 
@@ -162,9 +163,27 @@ Clique em **⬇ ZIP** para baixar. Conferência opcional: [`packages/SHA256SUMS.
 
 </details>
 
+### Contexto e continuidade de projetos
+
+| Competência | Para que serve | Quando usar | Versão | Baixar |
+| --- | --- | --- | --- | --- |
+| [Project Context](skills/universal/project-context/SKILL.md) | Contexto persistente modular, retomada seletiva e detecção de mudanças. | Ao iniciar ou retomar projetos e manter contexto entre sessões. | 0.1.0 | **[⬇ ZIP](https://github.com/LucasLopes245/skill-engineering-lab/raw/main/packages/project-context/project-context-v0.1.0.zip)** |
+
+<details>
+<summary>Detalhes: Project Context</summary>
+
+- **Tipo:** Própria da equipe
+- **Autoria e licença:** Skill Engineering Lab, Autoria própria; licença de redistribuição não definida ([fonte oficial](https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/universal/project-context))
+- **Dependências:** Python 3.10+ e execução local; Git opcional. Escreve apenas contexto do projeto.
+- **Validação:** Em avaliação: testes locais e sessões simuladas com/sem Git; sem homologação ou teste independente de modelo.
+- **Exemplo de pedido:** “Use $project-context para retomar o projeto, verificar alterações e consultar apenas os módulos relevantes.”
+- **Arquivos-fonte:** [skills/universal/project-context](skills/universal/project-context)
+
+</details>
+
 <!-- catalogo:fim -->
 
-Competências próprias da equipe ainda não estão publicadas: dependem de autorização de divulgação, porque este repositório é público.
+A skill própria `project-context` foi publicada a pedido do responsável pelo repositório. Está em avaliação; documentação e testes em [Skill Lab](docs/skill-lab.md). Outros conteúdos próprios continuam sujeitos à revisão de divulgação.
 
 ## 🔌 Plugins e ferramentas (versão completa, com ações)
 
