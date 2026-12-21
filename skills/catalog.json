@@ -241,7 +241,7 @@
       "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/ata-reuniao",
       "dependencies": "Consulte SKILL.md.",
       "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
-      "distribute": false,
+      "distribute": true,
       "example": "Use a skill ata-reuniao.",
       "compat": {
         "Codex": "instalada"
@@ -261,7 +261,7 @@
       "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/documentacao-tecnica",
       "dependencies": "Consulte SKILL.md.",
       "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
-      "distribute": false,
+      "distribute": true,
       "example": "Use a skill documentacao-tecnica.",
       "compat": {
         "Codex": "instalada"
@@ -281,7 +281,7 @@
       "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/levantamento-requisitos",
       "dependencies": "Consulte SKILL.md.",
       "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
-      "distribute": false,
+      "distribute": true,
       "example": "Use a skill levantamento-requisitos.",
       "compat": {
         "Codex": "instalada"
@@ -301,7 +301,7 @@
       "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/qti-power-automate-engineering",
       "dependencies": "Consulte SKILL.md.",
       "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
-      "distribute": false,
+      "distribute": true,
       "example": "Use a skill qti-power-automate-engineering.",
       "compat": {
         "Codex": "instalada"
@@ -321,7 +321,7 @@
       "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/sincronizar-skills",
       "dependencies": "Consulte SKILL.md.",
       "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
-      "distribute": false,
+      "distribute": true,
       "example": "Use a skill sincronizar-skills.",
       "compat": {
         "Codex": "instalada"
@@ -341,7 +341,7 @@
       "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/tap-projeto",
       "dependencies": "Consulte SKILL.md.",
       "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
-      "distribute": false,
+      "distribute": true,
       "example": "Use a skill tap-projeto.",
       "compat": {
         "Codex": "instalada"
@@ -361,7 +361,7 @@
       "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/triagem-projetos",
       "dependencies": "Consulte SKILL.md.",
       "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
-      "distribute": false,
+      "distribute": true,
       "example": "Use a skill triagem-projetos.",
       "compat": {
         "Codex": "instalada"

@@ -5,4 +5,11 @@ e75b4670b5e687d8406fe9d2a9fe518c46e28083b6ab9ef105f42ce092753a88  alm-and-versio
 24677ad7a503be903ef8a24da9b7106009b164b014c699d976407783a69fc782  automation/power-automate-ms-referencia-v2.1.0.zip
 ac6a74156a99fafabd1f08d5b18b0e3d558725efe10022fb32d2006d605081fd  data-and-integration/dataverse-referencia-v1.20.0.zip
 fa4de3f87a9336af791bd96c5c063e0beb8f487d6f1a087876d47c489e21c3ad  project-context/project-context-v0.1.0.zip
+645740b4b579412793f75d071e1fb2b2969488b6474b75bd933b0bef57dc75bc  qti-workflows/ata-reuniao-v0.1.0.zip
+ae81dd0ce0139f1f8ff3fbb98ab03c6bf012d18ced174af4b73e2a2693688982  qti-workflows/documentacao-tecnica-v0.1.0.zip
+0adc74bec2160634bb8da8c042af3351dc4a20555e4d6c2b8ae75daf30376e72  qti-workflows/levantamento-requisitos-v0.1.0.zip
+0e1682dd218a66006cef78687ca6a231856f8defe22c3f217466343e30573ba5  qti-workflows/qti-power-automate-engineering-v0.1.0.zip
+be9735d5671fd04eec05e086d7ad412fb3899e8bd1586aa359843f688ad009ab  qti-workflows/sincronizar-skills-v0.1.0.zip
+c012e7034ad40cb29ca65359b6c069cd85fc93584dcc28c5150d845f5c109dab  qti-workflows/tap-projeto-v0.1.0.zip
+8df22a5e087055b2a7c2fb33b079cf5092469aa6ca27570716725fd5dece60a4  qti-workflows/triagem-projetos-v0.1.0.zip
 ab90dea7095c7af8238335177f4cbd0267ec15d5f79512c3670d1b260ecdb6be  testing-and-quality/eval-guide-referencia-v1.1.0.zip

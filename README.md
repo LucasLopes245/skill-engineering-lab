@@ -40,6 +40,13 @@ Clique em **⬇ ZIP** para baixar. Conferência opcional: [`packages/SHA256SUMS.
 | Copilot Studio Workflow (FastTrack) | 🟢 | ⚪ | ⚪ | ⚪ | ⚪ |
 | Power Platform Solution Compare | 🟢 | ⚠️ | ⚪ | ⚪ | ⚪ |
 | Project Context | ⚪ | ⚪ | ⚪ | 🟢 | ⚪ |
+| Registro de reuniões | — | — | — | 🟢 | — |
+| Documentação técnica | — | — | — | 🟢 | — |
+| Levantamento de requisitos | — | — | — | 🟢 | — |
+| Engenharia Power Automate QTI | — | — | — | 🟢 | — |
+| Sincronização de skills | — | — | — | 🟢 | — |
+| Termo de abertura de projeto | — | — | — | 🟢 | — |
+| Triagem de projetos | — | — | — | 🟢 | — |
 
 ### Automação (Power Automate)
 
@@ -178,6 +185,102 @@ Clique em **⬇ ZIP** para baixar. Conferência opcional: [`packages/SHA256SUMS.
 - **Validação:** Em avaliação: testes locais e sessões simuladas com/sem Git; sem homologação ou teste independente de modelo.
 - **Exemplo de pedido:** “Use $project-context para retomar o projeto, verificar alterações e consultar apenas os módulos relevantes.”
 - **Arquivos-fonte:** [skills/universal/project-context](skills/universal/project-context)
+
+</details>
+
+### Fluxos e documentação Qualificar TI
+
+| Competência | Para que serve | Quando usar | Versão | Baixar |
+| --- | --- | --- | --- | --- |
+| [Registro de reuniões](skills/domain/ata-reuniao/SKILL.md) | Registro de reuniões | Ao solicitar registro de reuniões. | 0.1.0 | **[⬇ ZIP](https://github.com/LucasLopes245/skill-engineering-lab/raw/main/packages/qti-workflows/ata-reuniao-v0.1.0.zip)** |
+| [Documentação técnica](skills/domain/documentacao-tecnica/SKILL.md) | Documentação técnica | Ao solicitar documentação técnica. | 0.1.0 | **[⬇ ZIP](https://github.com/LucasLopes245/skill-engineering-lab/raw/main/packages/qti-workflows/documentacao-tecnica-v0.1.0.zip)** |
+| [Levantamento de requisitos](skills/domain/levantamento-requisitos/SKILL.md) | Levantamento de requisitos | Ao solicitar levantamento de requisitos. | 0.1.0 | **[⬇ ZIP](https://github.com/LucasLopes245/skill-engineering-lab/raw/main/packages/qti-workflows/levantamento-requisitos-v0.1.0.zip)** |
+| [Engenharia Power Automate QTI](skills/domain/qti-power-automate-engineering/SKILL.md) | Engenharia Power Automate QTI | Ao solicitar engenharia power automate qti. | 0.1.0 | **[⬇ ZIP](https://github.com/LucasLopes245/skill-engineering-lab/raw/main/packages/qti-workflows/qti-power-automate-engineering-v0.1.0.zip)** |
+| [Sincronização de skills](skills/domain/sincronizar-skills/SKILL.md) | Sincronização de skills | Ao solicitar sincronização de skills. | 0.1.0 | **[⬇ ZIP](https://github.com/LucasLopes245/skill-engineering-lab/raw/main/packages/qti-workflows/sincronizar-skills-v0.1.0.zip)** |
+| [Termo de abertura de projeto](skills/domain/tap-projeto/SKILL.md) | Termo de abertura de projeto | Ao solicitar termo de abertura de projeto. | 0.1.0 | **[⬇ ZIP](https://github.com/LucasLopes245/skill-engineering-lab/raw/main/packages/qti-workflows/tap-projeto-v0.1.0.zip)** |
+| [Triagem de projetos](skills/domain/triagem-projetos/SKILL.md) | Triagem de projetos | Ao solicitar triagem de projetos. | 0.1.0 | **[⬇ ZIP](https://github.com/LucasLopes245/skill-engineering-lab/raw/main/packages/qti-workflows/triagem-projetos-v0.1.0.zip)** |
+
+<details>
+<summary>Detalhes: Registro de reuniões</summary>
+
+- **Tipo:** Própria da equipe
+- **Autoria e licença:** Qualificar TI, Licença de redistribuição não definida ([fonte oficial](https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/ata-reuniao))
+- **Dependências:** Consulte SKILL.md.
+- **Validação:** Importada de biblioteca existente; avaliação independente não realizada.
+- **Exemplo de pedido:** “Use a skill ata-reuniao.”
+- **Arquivos-fonte:** [skills/domain/ata-reuniao](skills/domain/ata-reuniao)
+
+</details>
+
+<details>
+<summary>Detalhes: Documentação técnica</summary>
+
+- **Tipo:** Própria da equipe
+- **Autoria e licença:** Qualificar TI, Licença de redistribuição não definida ([fonte oficial](https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/documentacao-tecnica))
+- **Dependências:** Consulte SKILL.md.
+- **Validação:** Importada de biblioteca existente; avaliação independente não realizada.
+- **Exemplo de pedido:** “Use a skill documentacao-tecnica.”
+- **Arquivos-fonte:** [skills/domain/documentacao-tecnica](skills/domain/documentacao-tecnica)
+
+</details>
+
+<details>
+<summary>Detalhes: Levantamento de requisitos</summary>
+
+- **Tipo:** Própria da equipe
+- **Autoria e licença:** Qualificar TI, Licença de redistribuição não definida ([fonte oficial](https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/levantamento-requisitos))
+- **Dependências:** Consulte SKILL.md.
+- **Validação:** Importada de biblioteca existente; avaliação independente não realizada.
+- **Exemplo de pedido:** “Use a skill levantamento-requisitos.”
+- **Arquivos-fonte:** [skills/domain/levantamento-requisitos](skills/domain/levantamento-requisitos)
+
+</details>
+
+<details>
+<summary>Detalhes: Engenharia Power Automate QTI</summary>
+
+- **Tipo:** Própria da equipe
+- **Autoria e licença:** Qualificar TI, Licença de redistribuição não definida ([fonte oficial](https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/qti-power-automate-engineering))
+- **Dependências:** Consulte SKILL.md.
+- **Validação:** Importada de biblioteca existente; avaliação independente não realizada.
+- **Exemplo de pedido:** “Use a skill qti-power-automate-engineering.”
+- **Arquivos-fonte:** [skills/domain/qti-power-automate-engineering](skills/domain/qti-power-automate-engineering)
+
+</details>
+
+<details>
+<summary>Detalhes: Sincronização de skills</summary>
+
+- **Tipo:** Própria da equipe
+- **Autoria e licença:** Qualificar TI, Licença de redistribuição não definida ([fonte oficial](https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/sincronizar-skills))
+- **Dependências:** Consulte SKILL.md.
+- **Validação:** Importada de biblioteca existente; avaliação independente não realizada.
+- **Exemplo de pedido:** “Use a skill sincronizar-skills.”
+- **Arquivos-fonte:** [skills/domain/sincronizar-skills](skills/domain/sincronizar-skills)
+
+</details>
+
+<details>
+<summary>Detalhes: Termo de abertura de projeto</summary>
+
+- **Tipo:** Própria da equipe
+- **Autoria e licença:** Qualificar TI, Licença de redistribuição não definida ([fonte oficial](https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/tap-projeto))
+- **Dependências:** Consulte SKILL.md.
+- **Validação:** Importada de biblioteca existente; avaliação independente não realizada.
+- **Exemplo de pedido:** “Use a skill tap-projeto.”
+- **Arquivos-fonte:** [skills/domain/tap-projeto](skills/domain/tap-projeto)
+
+</details>
+
+<details>
+<summary>Detalhes: Triagem de projetos</summary>
+
+- **Tipo:** Própria da equipe
+- **Autoria e licença:** Qualificar TI, Licença de redistribuição não definida ([fonte oficial](https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/triagem-projetos))
+- **Dependências:** Consulte SKILL.md.
+- **Validação:** Importada de biblioteca existente; avaliação independente não realizada.
+- **Exemplo de pedido:** “Use a skill triagem-projetos.”
+- **Arquivos-fonte:** [skills/domain/triagem-projetos](skills/domain/triagem-projetos)
 
 </details>
 
