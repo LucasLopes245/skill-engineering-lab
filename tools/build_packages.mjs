@@ -10,7 +10,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { inflateRawSync } from 'node:zlib';
 
 const REPO = 'LucasLopes245/skill-engineering-lab';
-const ALLOWED_EXT = new Set(['md', 'json', 'yml', 'yaml', 'py', 'txt', 'csv', 'html']);
+const ALLOWED_EXT = new Set(['md', 'json', 'yml', 'yaml', 'py', 'txt', 'csv', 'html', 'ps1', 'docx']);
 const ALLOWED_BARE = new Set(['LICENSE']);
 const SECRETS = [
   [/ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}/, 'token do GitHub'],

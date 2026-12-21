@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sincronizar skills"
+  short_description: "Compara e sincroniza skills entre o desktop e o OneDrive"
+  default_prompt: "Use $sincronizar-skills para publicar minhas skills no OneDrive ou puxar a versão de lá; vou indicar a direção."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Levantamento de requisitos"
+  short_description: "Transforma reuniões em requisitos para validação"
+  default_prompt: "Use $levantamento-requisitos para analisar esta transcrição do Teams e preparar a devolutiva para validação do solicitante."

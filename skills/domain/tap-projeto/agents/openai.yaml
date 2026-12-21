@@ -1,0 +1,4 @@
+interface:
+  display_name: "TAP-projeto"
+  short_description: "Prepara o TAP com continuidade da triagem do projeto"
+  default_prompt: "Use $tap-projeto para preparar o Termo de Abertura do Projeto a partir da triagem e do contexto que vou fornecer."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Triagem de projetos"
+  short_description: "Prepara a triagem de projetos da Qualificar TI"
+  default_prompt: "Use $triagem-projetos para preparar o preenchimento de uma proposta de projeto a partir do contexto que vou fornecer."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ata de reunião"
+  short_description: "Atas com decisões, responsáveis e próximos passos"
+  default_prompt: "Use $ata-reuniao para transformar esta transcrição em uma ata pronta para colar no canal, destacando decisões, papéis, responsabilidades e pendências."

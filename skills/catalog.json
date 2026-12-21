@@ -27,6 +27,10 @@
     "project-context": {
       "title": "Contexto e continuidade de projetos",
       "intro": "Retomada seletiva e manutenção incremental."
+    },
+    "qti-workflows": {
+      "title": "Fluxos e documentação Qualificar TI",
+      "intro": "Skills de automação e documentação de projetos."
     }
   },
   "skills": [
@@ -221,6 +225,146 @@
         "Claude Code": "formato",
         "Codex": "instalada",
         "Copilot Studio": "formato"
+      }
+    },
+    {
+      "name": "ata-reuniao",
+      "path": "skills/domain/ata-reuniao",
+      "title": "Registro de reuniões",
+      "category": "qti-workflows",
+      "version": "0.1.0",
+      "type": "own",
+      "summary": "Registro de reuniões",
+      "when": "Ao solicitar registro de reuniões.",
+      "author": "Qualificar TI",
+      "license": "Licença de redistribuição não definida",
+      "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/ata-reuniao",
+      "dependencies": "Consulte SKILL.md.",
+      "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
+      "distribute": false,
+      "example": "Use a skill ata-reuniao.",
+      "compat": {
+        "Codex": "instalada"
+      }
+    },
+    {
+      "name": "documentacao-tecnica",
+      "path": "skills/domain/documentacao-tecnica",
+      "title": "Documentação técnica",
+      "category": "qti-workflows",
+      "version": "0.1.0",
+      "type": "own",
+      "summary": "Documentação técnica",
+      "when": "Ao solicitar documentação técnica.",
+      "author": "Qualificar TI",
+      "license": "Licença de redistribuição não definida",
+      "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/documentacao-tecnica",
+      "dependencies": "Consulte SKILL.md.",
+      "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
+      "distribute": false,
+      "example": "Use a skill documentacao-tecnica.",
+      "compat": {
+        "Codex": "instalada"
+      }
+    },
+    {
+      "name": "levantamento-requisitos",
+      "path": "skills/domain/levantamento-requisitos",
+      "title": "Levantamento de requisitos",
+      "category": "qti-workflows",
+      "version": "0.1.0",
+      "type": "own",
+      "summary": "Levantamento de requisitos",
+      "when": "Ao solicitar levantamento de requisitos.",
+      "author": "Qualificar TI",
+      "license": "Licença de redistribuição não definida",
+      "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/levantamento-requisitos",
+      "dependencies": "Consulte SKILL.md.",
+      "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
+      "distribute": false,
+      "example": "Use a skill levantamento-requisitos.",
+      "compat": {
+        "Codex": "instalada"
+      }
+    },
+    {
+      "name": "qti-power-automate-engineering",
+      "path": "skills/domain/qti-power-automate-engineering",
+      "title": "Engenharia Power Automate QTI",
+      "category": "qti-workflows",
+      "version": "0.1.0",
+      "type": "own",
+      "summary": "Engenharia Power Automate QTI",
+      "when": "Ao solicitar engenharia power automate qti.",
+      "author": "Qualificar TI",
+      "license": "Licença de redistribuição não definida",
+      "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/qti-power-automate-engineering",
+      "dependencies": "Consulte SKILL.md.",
+      "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
+      "distribute": false,
+      "example": "Use a skill qti-power-automate-engineering.",
+      "compat": {
+        "Codex": "instalada"
+      }
+    },
+    {
+      "name": "sincronizar-skills",
+      "path": "skills/domain/sincronizar-skills",
+      "title": "Sincronização de skills",
+      "category": "qti-workflows",
+      "version": "0.1.0",
+      "type": "own",
+      "summary": "Sincronização de skills",
+      "when": "Ao solicitar sincronização de skills.",
+      "author": "Qualificar TI",
+      "license": "Licença de redistribuição não definida",
+      "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/sincronizar-skills",
+      "dependencies": "Consulte SKILL.md.",
+      "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
+      "distribute": false,
+      "example": "Use a skill sincronizar-skills.",
+      "compat": {
+        "Codex": "instalada"
+      }
+    },
+    {
+      "name": "tap-projeto",
+      "path": "skills/domain/tap-projeto",
+      "title": "Termo de abertura de projeto",
+      "category": "qti-workflows",
+      "version": "0.1.0",
+      "type": "own",
+      "summary": "Termo de abertura de projeto",
+      "when": "Ao solicitar termo de abertura de projeto.",
+      "author": "Qualificar TI",
+      "license": "Licença de redistribuição não definida",
+      "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/tap-projeto",
+      "dependencies": "Consulte SKILL.md.",
+      "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
+      "distribute": false,
+      "example": "Use a skill tap-projeto.",
+      "compat": {
+        "Codex": "instalada"
+      }
+    },
+    {
+      "name": "triagem-projetos",
+      "path": "skills/domain/triagem-projetos",
+      "title": "Triagem de projetos",
+      "category": "qti-workflows",
+      "version": "0.1.0",
+      "type": "own",
+      "summary": "Triagem de projetos",
+      "when": "Ao solicitar triagem de projetos.",
+      "author": "Qualificar TI",
+      "license": "Licença de redistribuição não definida",
+      "source": "https://github.com/LucasLopes245/skill-engineering-lab/tree/main/skills/domain/triagem-projetos",
+      "dependencies": "Consulte SKILL.md.",
+      "validation": "Importada de biblioteca existente; avaliação independente não realizada.",
+      "distribute": false,
+      "example": "Use a skill triagem-projetos.",
+      "compat": {
+        "Codex": "instalada"
       }
     }
   ]

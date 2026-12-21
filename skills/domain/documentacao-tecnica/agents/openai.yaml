@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentação técnica"
+  short_description: "Documenta soluções no modelo Word da Qualificar TI"
+  default_prompt: "Use $documentacao-tecnica para inspecionar as fontes desta solução e preencher ou atualizar a documentação técnica no Word institucional."
